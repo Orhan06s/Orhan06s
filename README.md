@@ -1,16 +1,14 @@
-## Hi there 👋
+## Orhan
 
-<!--
-**Orhan06s/Orhan06s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development student at Avans University of Applied Sciences.
+Most of my projects are school projects built in Scrum teams.
 
-Here are some ideas to get you started:
+**Stack:** HTML, CSS, JavaScript, PHP, Laravel, Vue, Python, C# / .NET, SQL Server, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- Incident Management – Laravel app for a municipality (team project)
+- RevaliNow – client module for a rehab practice (Vue, C# API, SQL Server)
+- Future Factory – Laravel simulation of a vehicle assembly line
+- Future Color – paint-mixing simulator in plain JavaScript
+
+Right now I'm learning .NET, Entity Framework and software testing with Selenium.
