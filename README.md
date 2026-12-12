@@ -6,6 +6,8 @@
 
 's-Hertogenbosch, Netherlands
 
+[LinkedIn](https://www.linkedin.com/in/orhan-osmanoglu-249671404) · [GitHub](https://github.com/Orhan06s)
+
 </div>
 
 ---
