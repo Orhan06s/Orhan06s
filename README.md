@@ -22,6 +22,7 @@
 
 - **De Zachte Heelmeesters**: hospital web app for a real client, built in a team of 7. I set up the deployment with **GitHub Actions** (test, acceptance and production environments).
 - **RevaliNow**: client module for a rehabilitation practice (Vue front-end, C# API, SQL Server).
+- **Etsy automation**: Python system that runs online stores 24/7 on AWS, with a Laravel dashboard.
 - **Dewy**: mobile app built with **Expo / React Native**, together with a friend.
 - **Future Factory**: Laravel simulation of a vehicle assembly line with roles, robot scheduling and a module catalog.
 
@@ -50,9 +51,17 @@
 ![Laravel](https://img.shields.io/badge/Laravel-161b22?style=for-the-badge&logo=laravel&logoColor=FF2D20)
 ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB)
 
-**Data & DevOps**
+**Data & APIs**
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-161b22?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927)
+![MySQL](https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-161b22?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Etsy API](https://img.shields.io/badge/Etsy%20API-161b22?style=for-the-badge&logo=etsy&logoColor=F16521)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS%20EC2-161b22?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![MobaXterm](https://img.shields.io/badge/MobaXterm-161b22?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 
